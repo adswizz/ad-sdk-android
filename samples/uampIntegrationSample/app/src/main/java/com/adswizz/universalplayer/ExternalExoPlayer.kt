@@ -442,14 +442,20 @@ class ExternalExoPlayer(val context: Context) : AdPlayer, Player.Listener, Analy
         listenerList.forEach { it.get()?.onError(errorMessage) }
     }
 
-    override fun onPositionDiscontinuity(reason: Int) {
+    override fun onPositionDiscontinuity(
+        oldPosition: Player.PositionInfo,
+        newPosition: Player.PositionInfo,
+        reason: Int
+    ) {
+        // seekTo(position) seeks inside the current ad, only a seek to another item is a track change
+        val mediaItemChanged = oldPosition.mediaItemIndex != newPosition.mediaItemIndex
         var posChanged = false
         if (reason == Player.DISCONTINUITY_REASON_AUTO_TRANSITION) {  // transition from one track to the next
             playingIndex++
             duration = player.duration.toDouble() / 1000
             listenerList.forEach { it.get()?.onTrackChanged(playingIndex) }
             posChanged = true
-        } else if (reason == Player.DISCONTINUITY_REASON_SEEK) {    // triggered by seek to end of track function
+        } else if (reason == Player.DISCONTINUITY_REASON_SEEK && mediaItemChanged) {    // triggered by seek to end of track function
             listenerList.forEach { it.get()?.onSeekToTrackEnd(playingIndex) }
             playingIndex++
             duration = player.duration.toDouble() / 1000
