@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+### Removed
+- The `com.adswizz:exoplayer2x` artifact is no longer published. The last available version is `8.3.4`, which remains available for existing integrations. If you use the **_AdswizzSDK_** internal player, we recommend migrating to `com.adswizz:exoplayer-media3`, or playing ads with your own player. For more information, see the [Dependencies section](/Android/SDKAndroid/GetStarted#dependencies).
+
 ## [8.3.4] - 2026-11-04
 ### Fixed
 - Fixed VAST parser `no-fill` behavior when responses containing neither `<Ad>` nor `<Error>` elements, received directly or at the end of a wrapper chain, are now correctly treated as empty ad responses instead of invalid VAST.
