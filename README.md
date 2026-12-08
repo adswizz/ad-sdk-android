@@ -25,7 +25,6 @@ Full documentation is available at [docs.sdk.adswizz.com](https://docs.sdk.adswi
 ## Verifying releases
 
 Every AdsWizz SDK release is signed with the AdsWizz SDK GPG key:
-
 - Each published Maven file (`.aar`, `.pom`, `.module`) has its own detached signature, `<file>.asc`, published next to it.
 - For each version we also publish a signed list of SHA-256 hashes:
   - `sha256sums/<version>/sha256sums.txt`
