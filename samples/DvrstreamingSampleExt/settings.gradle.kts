@@ -1,6 +1,4 @@
 import java.net.URI
-import java.util.Properties
-import java.io.FileInputStream
 
 pluginManagement {
     repositories {
@@ -25,22 +23,6 @@ dependencyResolutionManagement {
         maven {
 
             url = URI("https://raw.githubusercontent.com/adswizz/ad-sdk-android/master/releases")
-
-            credentials(HttpHeaderCredentials::class) {
-                name = "Authorization"
-                val envToken = System.getenv("ADSWIZZ_TOKEN")
-                if(envToken != null){
-                    value = envToken
-                }
-                else {
-                    val properties = Properties()
-                    properties. load(FileInputStream(File(rootProject.projectDir.path, "local.properties")))
-                    value = properties["adswizzMavenToken"].toString()
-                }
-            }
-            authentication {
-                create<HttpHeaderAuthentication>("header")
-            }
         }
     }
 }
