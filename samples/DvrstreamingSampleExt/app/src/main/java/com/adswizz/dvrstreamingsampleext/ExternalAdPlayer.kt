@@ -434,12 +434,18 @@ class ExternalAdPlayer(private val context: Context) : AdPlayer, Player.Listener
         }
     }
 
-    override fun onPositionDiscontinuity(reason: Int) {
+    override fun onPositionDiscontinuity(
+        oldPosition: Player.PositionInfo,
+        newPosition: Player.PositionInfo,
+        reason: Int
+    ) {
+        // seekTo(position) seeks inside the current ad, only a seek to another item is a track change
+        val mediaItemChanged = oldPosition.mediaItemIndex != newPosition.mediaItemIndex
         if (reason == Player.DISCONTINUITY_REASON_AUTO_TRANSITION) {  // transition from one track to the next
             playingIndex++
             duration = player.duration.toDuration(DurationUnit.MILLISECONDS)
             listenerList.forEach { it.onTrackChanged(playingIndex) }
-        } else if (reason == Player.DISCONTINUITY_REASON_SEEK) {    // triggered by seek to end of track function
+        } else if (reason == Player.DISCONTINUITY_REASON_SEEK && mediaItemChanged) {    // triggered by seek to end of track function
             listenerList.forEach { it.onSeekToTrackEnd(playingIndex) }
             playingIndex++
             duration = player.duration.toDuration(DurationUnit.MILLISECONDS)
