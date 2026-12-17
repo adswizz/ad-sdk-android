@@ -20,11 +20,6 @@ allprojects {
 
     maven {
       url = uri("https://raw.githubusercontent.com/adswizz/ad-sdk-android/master/releases")
-      credentials(HttpHeaderCredentials) {
-        name = "Authorization"
-        value = "Your token here"
-      }
-      authentication { header(HttpHeaderAuthentication) }
     }
   }
 

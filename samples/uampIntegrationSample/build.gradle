@@ -23,13 +23,6 @@ allprojects {
         maven { url 'https://jitpack.io' }
         maven {
             url "https://raw.githubusercontent.com/adswizz/ad-sdk-android/master/releases"
-            credentials(HttpHeaderCredentials) {
-                name = "Authorization"
-                value = localProperties["adswizzToken"] ?: System.getenv("ADSWIZZ_TOKEN")
-            }
-            authentication {
-                header(HttpHeaderAuthentication)
-            }
         }
     }
 }

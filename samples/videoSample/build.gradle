@@ -21,21 +21,6 @@ allprojects {
 
         maven {
             url "https://raw.githubusercontent.com/adswizz/ad-sdk-android/master/releases"
-            credentials(HttpHeaderCredentials) {
-                name = "Authorization"
-                def envToken = System.getenv("ADSWIZZ_TOKEN")
-                if (envToken != null) {
-                    value = envToken
-                }
-                else {
-                    Properties localProperties = new Properties()
-                    localProperties.load(project.rootProject.file('local.properties').newDataInputStream())
-                    value = localProperties["adswizzToken"]
-                }
-            }
-            authentication {
-                header(HttpHeaderAuthentication)
-            }
         }
     }
 }
