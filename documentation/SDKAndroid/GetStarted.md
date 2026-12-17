@@ -49,8 +49,9 @@ media3ExoplayerHLS = "androidx.media3:media3-exoplayer-hls:$media3Version"
 media3ExoplayerSS = "androidx.media3:media3-exoplayer-smoothstreaming:$media3Version"
 // only needed in exoplayer2x flavor
 exoPlayer = "com.google.android.exoplayer:exoplayer:$exoPlayerVerison"
-// needed by Open Measurement SDK device attestation
-webkit = "androidx.webkit:webkit:$webkitVersion"
+// needed by Open Measurement SDK 
+webkit = "androidx.webkit:webkit:$webkitVersion" // device attestation
+javascriptengine= "androidx.javascriptengine:javascriptengine:$androidxJavaScriptEngineVersion"
 
 ```
 
@@ -88,6 +89,7 @@ protobufJavaLiteVersion = '3.23.3'
 gmsPlayServicesLocationVersion = '21.3.0'
 roomVersion = '2.6.1'
 webkitVersion='1.3.0'
+androidxJavaScriptEngineVersion='1.1.0'
 
 //WearOS
 wearableSupportVersion = '2.9.0'
