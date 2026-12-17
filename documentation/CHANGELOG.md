@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [8.3.5] - 2026-12-17
+### Added
+- Added a new method `fun setJavaScriptSandboxType(javaScriptSandboxType: JavaScriptSandboxType)` to the **_AdswizzSDK_** object. This method is used to set the behavior when the SDK tries to use `JavaScriptEngine` feature.
+- Added `JavaScriptSandboxType` sealed class to define different integration types such as: `SdkInternal`, `None` and `Application(sandbox)`.
+
+### Changed
+- OMSDK library update, now the **_AdswizzSDK_** uses 1.6.12 version. This update changed how the verification scripts can be run for native ad sessions which adds the `androidx.javascriptengine:javascriptengine` dependency to the SDK dependency graph. For more technical details about JavaScriptEngine in OMSDK, please visit the [JavaScriptEngine page](https://compliance.iabtechnologylab.com/integration-guide/android/javascript-engine.html).
+- Improved volume change observers to avoid MainThread workload.
+
 ## [8.3.4] - 2026-11-04
 ### Fixed
 - Fixed VAST parser `no-fill` behavior when responses containing neither `<Ad>` nor `<Error>` elements, received directly or at the end of a wrapper chain, are now correctly treated as empty ad responses instead of invalid VAST.
