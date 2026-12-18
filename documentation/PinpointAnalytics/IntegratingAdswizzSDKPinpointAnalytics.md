@@ -2,7 +2,7 @@
 ## Prerequisites
 
 *   Android Studio ( latest version )
-*   Minimum Kotlin version 1.8.22 
+*   Minimum Kotlin version 2.0.0
 
 ## Dependencies
 **_AdswizzSDKPinpointAnalytics** (com.adswizz:adswizz-sdk-pinpoint-analytics) depends on the following frameworks:

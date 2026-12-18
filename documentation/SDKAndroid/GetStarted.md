@@ -12,7 +12,7 @@ In a server-side insertion scenario, it takes the pressure off your app by makin
 * Android Studio Meerkat | 2024.3.1 (or later)
 * (AGP) Gradle Build Tools 8.6.0 (or later)
 * Minimum Android Compile SDK version 35 (or later)
-* Minimum Kotlin version 1.8.22 (or later)
+* Minimum Kotlin version 2.0.0 (or later)
 
 ## Changelog
 
