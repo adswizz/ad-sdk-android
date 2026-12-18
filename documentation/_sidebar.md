@@ -63,5 +63,4 @@
     - [Changelog](/Android/CHANGELOG.md)
 
 - API Docs
-	- <a href="/Android/api/index.html" target="_blank" rel="noopener" title="API Docs"><img src="/img/doc.text.png" data-origin="/img/doc.text.png" alt="Code" style="text-color:red"> API Docs</a>
-
+    - [<img src="/img/doc.text.png" alt="Code"> API Docs](/Android/api/index.html ':ignore :target=_self')
