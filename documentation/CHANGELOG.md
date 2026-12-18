@@ -5,12 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [8.3.5] - 2026-12-17
+## [8.3.5] - 2026-12-18
 ### Added
 - Added a new method `fun setJavaScriptSandboxType(javaScriptSandboxType: JavaScriptSandboxType)` to the **_AdswizzSDK_** object. This method is used to set the behavior when the SDK tries to use `JavaScriptEngine` feature. The current use case is only for OMSDK's audibility/viewability.
 - Added `JavaScriptSandboxType` sealed class to define different integration types such as: `SdkInternal`, `None` and `Application(sandbox)`.
 
 ### Changed
+- Changed backward compatibility to a minimum Kotlin 2.0 version.
 - OMSDK library update, now the **_AdswizzSDK_** uses 1.6.12 version. This update changed how the verification scripts can be run for native ad sessions which adds the `androidx.javascriptengine:javascriptengine` dependency to the SDK dependency graph. For more technical details about JavaScriptEngine in OMSDK, please visit the [JavaScriptEngine page](https://compliance.iabtechnologylab.com/integration-guide/android/javascript-engine.html).
 - Improved volume change observers to avoid `MainThread` workload.
 
