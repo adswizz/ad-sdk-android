@@ -1,0 +1,111 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.adswizz",
+    "module": "adswizz-common-internal",
+    "version": "8.3.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-common",
+          "version": {
+            "requires": "8.3.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adswizz-common-internal-8.3.5.aar",
+          "url": "adswizz-common-internal-8.3.5.aar",
+          "size": 29219,
+          "sha512": "4457a00309ccebd70a85d3011cd27280ba0b9b17decbe9187c175d56dc5689701fbd0617ac47b5ab28ad97fe31b0c8a6c3ebe95dd993a15b254c76ceac13935f",
+          "sha256": "53db5770285b3ae283037a0db47a3834265180d00a37b785a8d4e6c72ca5c075",
+          "sha1": "29b83e2801f8a3f1ef597443a76f9ff36438606d",
+          "md5": "3f51cae45a4f2398ba38ec3c1ffc84d3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.8.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.moshi",
+          "module": "moshi",
+          "version": {
+            "requires": "1.15.2"
+          }
+        },
+        {
+          "group": "com.squareup.moshi",
+          "module": "moshi-adapters",
+          "version": {
+            "requires": "1.15.2"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-common",
+          "version": {
+            "requires": "8.3.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adswizz-common-internal-8.3.5.aar",
+          "url": "adswizz-common-internal-8.3.5.aar",
+          "size": 29219,
+          "sha512": "4457a00309ccebd70a85d3011cd27280ba0b9b17decbe9187c175d56dc5689701fbd0617ac47b5ab28ad97fe31b0c8a6c3ebe95dd993a15b254c76ceac13935f",
+          "sha256": "53db5770285b3ae283037a0db47a3834265180d00a37b785a8d4e6c72ca5c075",
+          "sha1": "29b83e2801f8a3f1ef597443a76f9ff36438606d",
+          "md5": "3f51cae45a4f2398ba38ec3c1ffc84d3"
+        }
+      ]
+    }
+  ]
+}

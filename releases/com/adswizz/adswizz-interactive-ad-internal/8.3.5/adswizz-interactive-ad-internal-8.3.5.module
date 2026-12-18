@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.adswizz",
+    "module": "adswizz-interactive-ad-internal",
+    "version": "8.3.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "adswizz-interactive-ad-internal-8.3.5.aar",
+          "url": "adswizz-interactive-ad-internal-8.3.5.aar",
+          "size": 384612,
+          "sha512": "68945968d245f21883db85321c6f88d177e3ae6b38c8e76bc08ee095e38d8d925d492688398dc5fbd526141549fa02f076da7957b27fe9bf769ac7d8ebd1dc2e",
+          "sha256": "3140bd2b4247fd17389c1f47e0a0a58fb649b75698be93ddfe0fbb225a8a8671",
+          "sha1": "0b0c8317c1d771dbf939de922604c5984bfbca8f",
+          "md5": "0df8188da58c22721163f59a52e5731f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-core",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-common-internal",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-interactive-ad",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.moshi",
+          "module": "moshi",
+          "version": {
+            "requires": "1.15.2"
+          }
+        },
+        {
+          "group": "com.squareup.moshi",
+          "module": "moshi-adapters",
+          "version": {
+            "requires": "1.15.2"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-wearable",
+          "version": {
+            "requires": "18.1.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-ktx",
+          "version": {
+            "requires": "2.9.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adswizz-interactive-ad-internal-8.3.5.aar",
+          "url": "adswizz-interactive-ad-internal-8.3.5.aar",
+          "size": 384612,
+          "sha512": "68945968d245f21883db85321c6f88d177e3ae6b38c8e76bc08ee095e38d8d925d492688398dc5fbd526141549fa02f076da7957b27fe9bf769ac7d8ebd1dc2e",
+          "sha256": "3140bd2b4247fd17389c1f47e0a0a58fb649b75698be93ddfe0fbb225a8a8671",
+          "sha1": "0b0c8317c1d771dbf939de922604c5984bfbca8f",
+          "md5": "0df8188da58c22721163f59a52e5731f"
+        }
+      ]
+    }
+  ]
+}

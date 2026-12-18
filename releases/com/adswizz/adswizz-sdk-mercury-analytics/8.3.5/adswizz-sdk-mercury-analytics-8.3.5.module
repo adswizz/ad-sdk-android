@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.adswizz",
+    "module": "adswizz-sdk-mercury-analytics",
+    "version": "8.3.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "adswizz-sdk-mercury-analytics-8.3.5.aar",
+          "url": "adswizz-sdk-mercury-analytics-8.3.5.aar",
+          "size": 223950,
+          "sha512": "d700ab8c6cb7b1fc2699e4a3aca4b8868ef3c0b7c798901bee57df20e313d49af68b9f343e95b11ca263bf756b8f749c97de0bfe911196f67af5384c6414cb0f",
+          "sha256": "b9654c17341c17c7ec9bbb48ff67eb7c3c63132d4e5dbdc0d1db5e278c0b01ea",
+          "sha1": "06484f62d79745ede0fd49888b1163e18fbbcd5e",
+          "md5": "29466d3c3beccfca127773547d4dbdf5"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-core",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-common-internal",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.8.2"
+          }
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-javalite",
+          "version": {
+            "requires": "3.25.5"
+          }
+        },
+        {
+          "group": "androidx.work",
+          "module": "work-runtime-ktx",
+          "version": {
+            "requires": "2.8.1"
+          }
+        },
+        {
+          "group": "androidx.room",
+          "module": "room-runtime",
+          "version": {
+            "requires": "2.6.1"
+          }
+        },
+        {
+          "group": "androidx.room",
+          "module": "room-ktx",
+          "version": {
+            "requires": "2.6.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adswizz-sdk-mercury-analytics-8.3.5.aar",
+          "url": "adswizz-sdk-mercury-analytics-8.3.5.aar",
+          "size": 223950,
+          "sha512": "d700ab8c6cb7b1fc2699e4a3aca4b8868ef3c0b7c798901bee57df20e313d49af68b9f343e95b11ca263bf756b8f749c97de0bfe911196f67af5384c6414cb0f",
+          "sha256": "b9654c17341c17c7ec9bbb48ff67eb7c3c63132d4e5dbdc0d1db5e278c0b01ea",
+          "sha1": "06484f62d79745ede0fd49888b1163e18fbbcd5e",
+          "md5": "29466d3c3beccfca127773547d4dbdf5"
+        }
+      ]
+    }
+  ]
+}

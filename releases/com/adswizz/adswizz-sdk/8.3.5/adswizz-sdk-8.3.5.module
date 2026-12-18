@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.adswizz",
+    "module": "adswizz-sdk",
+    "version": "8.3.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-common",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-core",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-interactive-ad",
+          "version": {
+            "requires": "8.3.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adswizz-sdk-8.3.5.aar",
+          "url": "adswizz-sdk-8.3.5.aar",
+          "size": 23069,
+          "sha512": "80a340034f24a1600e6a8075655fb62117c7fbde81671318238b63825a8b1d0f3161c01d8f8624454b45a81c65a948caf9989d99e6b19d60564f26a5fff84a64",
+          "sha256": "64bfde5fedd5fb9dbc2bf7a1a10744e2643401846e9db1e0a34d6825bcdaf65d",
+          "sha1": "726bc6b9bf61af1875f8ce295ee18af4d175cd28",
+          "md5": "74fc31a7620afe05c213629111d8285e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-common-internal",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-interactive-ad-internal",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-data-collector",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-omsdk",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-common",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-core",
+          "version": {
+            "requires": "8.3.5"
+          }
+        },
+        {
+          "group": "com.adswizz",
+          "module": "adswizz-interactive-ad",
+          "version": {
+            "requires": "8.3.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adswizz-sdk-8.3.5.aar",
+          "url": "adswizz-sdk-8.3.5.aar",
+          "size": 23069,
+          "sha512": "80a340034f24a1600e6a8075655fb62117c7fbde81671318238b63825a8b1d0f3161c01d8f8624454b45a81c65a948caf9989d99e6b19d60564f26a5fff84a64",
+          "sha256": "64bfde5fedd5fb9dbc2bf7a1a10744e2643401846e9db1e0a34d6825bcdaf65d",
+          "sha1": "726bc6b9bf61af1875f8ce295ee18af4d175cd28",
+          "md5": "74fc31a7620afe05c213629111d8285e"
+        }
+      ]
+    }
+  ]
+}

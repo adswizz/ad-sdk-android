@@ -1,0 +1,145 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.adswizz",
+    "module": "adswizz-common",
+    "version": "8.3.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "androidx.javascriptengine",
+          "module": "javascriptengine",
+          "version": {
+            "requires": "1.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adswizz-common-8.3.5.aar",
+          "url": "adswizz-common-8.3.5.aar",
+          "size": 72183,
+          "sha512": "f94e85de969dc470b1e08f9adedd806d4284ee44978c32b543ee2ed1a9f0b269619deac1e9d5e55a530fedf5458d707c7375a8dda0165e4ffc2bd946dbf8e145",
+          "sha256": "232b7d5da0eb25d8100ce880c97199746953e4c5ed3ec52536b8f99a28cf60ee",
+          "sha1": "938c5869780f75e5bbbded0b7fde8b02eb1d5dc7",
+          "md5": "317a1c1861af49c0b6d0a2c4b09c1afa"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.8.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.moshi",
+          "module": "moshi",
+          "version": {
+            "requires": "1.15.2"
+          }
+        },
+        {
+          "group": "com.squareup.moshi",
+          "module": "moshi-adapters",
+          "version": {
+            "requires": "1.15.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "androidx.javascriptengine",
+          "module": "javascriptengine",
+          "version": {
+            "requires": "1.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adswizz-common-8.3.5.aar",
+          "url": "adswizz-common-8.3.5.aar",
+          "size": 72183,
+          "sha512": "f94e85de969dc470b1e08f9adedd806d4284ee44978c32b543ee2ed1a9f0b269619deac1e9d5e55a530fedf5458d707c7375a8dda0165e4ffc2bd946dbf8e145",
+          "sha256": "232b7d5da0eb25d8100ce880c97199746953e4c5ed3ec52536b8f99a28cf60ee",
+          "sha1": "938c5869780f75e5bbbded0b7fde8b02eb1d5dc7",
+          "md5": "317a1c1861af49c0b6d0a2c4b09c1afa"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "adswizz-common-8.3.5-sources.jar",
+          "url": "adswizz-common-8.3.5-sources.jar",
+          "size": 17401,
+          "sha512": "02526bf32d813659fcd08d25c8077e041958eb64594565b2ee4f00fad2d90411c4b0d78a66d3494b66415d27489c55a291560c7f7d29bd37ce4e0772f33b9cb2",
+          "sha256": "788fb008ea6feb1790198f39ee68892b3e002cd536ab9e2754dde2b1f71ceefe",
+          "sha1": "16b3a237758ee6b1f7b323659dbc1682fa6e689c",
+          "md5": "0efcfd81cb3bcee7cd3a4472fb33725b"
+        }
+      ]
+    }
+  ]
+}

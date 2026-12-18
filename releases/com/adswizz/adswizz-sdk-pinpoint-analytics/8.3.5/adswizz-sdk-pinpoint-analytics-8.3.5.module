@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.adswizz",
+    "module": "adswizz-sdk-pinpoint-analytics",
+    "version": "8.3.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "adswizz-sdk-pinpoint-analytics-8.3.5.aar",
+          "url": "adswizz-sdk-pinpoint-analytics-8.3.5.aar",
+          "size": 83887,
+          "sha512": "f31dcc9a6a8f7eb5143e1c63c584d15530e96e788f3ed10c735d7b7659edc9cc734ca5856e0b18c977a79bd5572edfcd1f9907d0b4481ea1010821418b9e9f49",
+          "sha256": "934f9b7a68accba5bc9abbd77deb12e5c58dfe05113e0e49810ee207bb5c7665",
+          "sha1": "6b5eb5549304a04c47f188c57cff3651d5f6104e",
+          "md5": "09de395da487700ba31c1db447eb5eb6"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.moshi",
+          "module": "moshi",
+          "version": {
+            "requires": "1.15.2"
+          }
+        },
+        {
+          "group": "com.squareup.moshi",
+          "module": "moshi-adapters",
+          "version": {
+            "requires": "1.15.2"
+          }
+        },
+        {
+          "group": "androidx.work",
+          "module": "work-runtime-ktx",
+          "version": {
+            "requires": "2.8.1"
+          }
+        },
+        {
+          "group": "androidx.work",
+          "module": "work-multiprocess",
+          "version": {
+            "requires": "2.8.1"
+          }
+        },
+        {
+          "group": "androidx.room",
+          "module": "room-runtime",
+          "version": {
+            "requires": "2.6.1"
+          }
+        },
+        {
+          "group": "androidx.room",
+          "module": "room-ktx",
+          "version": {
+            "requires": "2.6.1"
+          }
+        },
+        {
+          "group": "com.amazonaws",
+          "module": "aws-android-sdk-core",
+          "version": {
+            "requires": "2.72.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adswizz-sdk-pinpoint-analytics-8.3.5.aar",
+          "url": "adswizz-sdk-pinpoint-analytics-8.3.5.aar",
+          "size": 83887,
+          "sha512": "f31dcc9a6a8f7eb5143e1c63c584d15530e96e788f3ed10c735d7b7659edc9cc734ca5856e0b18c977a79bd5572edfcd1f9907d0b4481ea1010821418b9e9f49",
+          "sha256": "934f9b7a68accba5bc9abbd77deb12e5c58dfe05113e0e49810ee207bb5c7665",
+          "sha1": "6b5eb5549304a04c47f188c57cff3651d5f6104e",
+          "md5": "09de395da487700ba31c1db447eb5eb6"
+        }
+      ]
+    }
+  ]
+}
